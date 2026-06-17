@@ -34060,5 +34060,12 @@
     "author": "Andsea",
     "description": "One-click voice recording → Speech-to-Text → AI summarization. Works on desktop & mobile. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "andsea007/obsidian-audio-inbox"
+  },
+  {
+    "id": "floating-mp3-player",
+    "name": "Floating MP3 Player",
+    "author": "Custom",
+    "description": "Open MP3 links in a floating player with playback speed controls and custom window sizing.",
+    "repo": "decai335335-debug/floating-mp3-player"
   }
 ]
